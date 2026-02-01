@@ -1,0 +1,8 @@
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/model/FraudCheckResponse.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/controller/FraudController.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/service/FraudRuleService.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/service/CardValidationService.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/FraudDetectionApplication.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/model/FraudCheckRequest.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/model/FraudVerdict.java
+/Users/udgarkhanal/projects/cc-fraud-detection/src/main/java/com/example/fraud/exception/GlobalExceptionHandler.java

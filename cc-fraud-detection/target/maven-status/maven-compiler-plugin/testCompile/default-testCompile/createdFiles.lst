@@ -1,0 +1,3 @@
+com/example/fraud/service/CardValidationServiceTest.class
+com/example/fraud/service/FraudRuleServiceTest.class
+com/example/fraud/controller/FraudControllerTest.class
